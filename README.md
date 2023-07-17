@@ -14,7 +14,8 @@ typst is cool and i need a cv
 
 copy the template folder and get writing
 
-maybe customize the look if you want
+you probably want to customize the look, see xenua_cv for an example and
+look at the [typst documentation](https://typst.app/docs/reference/) for reference
 
 then build with typst (≥0.6): 
 
