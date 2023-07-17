@@ -13,9 +13,9 @@
   set page(
     style.page.paper,
     margin: style.page.margin,
-    background: if style.confidential {
-      rotate(60deg, text(112pt, fill: rgb("FFDCD5"))[
-        *CONFIDENTIAL*
+    background: if style.confidential {               // look sometimes you just want to
+      rotate(57deg, text(118pt, fill: rgb("FFDCD5"))[ // put a big ass "confidential" on
+        *CONFIDENTIAL*                                // a document for fun, okay?
       ])} else {none}
   )
   set text(
@@ -35,7 +35,7 @@
     set text(size: style.size.h2)
     upper(it)
     v(-4mm)
-    line(length: 100%, stroke: style.line_height + style.colors.light)
+    line(length: 100%, stroke: style.line_height + style.colors.lighter)
   }
 
   put_keyword_dump_in_there()
@@ -65,7 +65,7 @@
         )
       ]
     )
-    line(length: 100%, stroke: style.line_height + style.colors.light)
+    line(length: 100%, stroke: style.line_height + style.colors.lighter)
   }
 
   

@@ -39,7 +39,7 @@
   ),
   size: (
     h1: 36pt,
-    h2: 12pt,
+    h2: 14pt,
     base: 10pt,
     small: 9pt,
   ),
@@ -83,7 +83,7 @@
     }
 }
 
-#let machine_reading_keyword_dump = [ // the future we live in... this actually does help and i hate that
+#let machine_reading_keyword_dump = [ // this actually does help and i hate that
     // based in part on the stackoverflow dev survey
     Rust, Python, Nix, JS, CSS, HTML, Web, Desktop, Embedded, Scalable, Server, Service, SAAS, Network, Administration,
     Java, Backend, High performance Async, Serverless, React, NextJS, Scala, Erlang, Haskell, COBOL, Kubernetes, K8s, k3s,
