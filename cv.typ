@@ -43,6 +43,13 @@
     base: 10pt,
     small: 9pt,
   ),
+  exp_bar: (
+    height: 3mm,
+    width: 32mm,
+    corner_radius: 1mm,
+    bar_offset: -0.5mm,
+    subtext_offset: -2mm,
+  ),
   colors: _default_colors(),
 )
 
@@ -51,7 +58,7 @@
 ]
 
 #let base_layout(
-  style,
+  style: default_style,
   header,
   left,
   right,
@@ -81,6 +88,34 @@
       v(-2mm)
       ref
     }
+}
+
+#let exp_bar(
+  style: default_style,
+  filled,
+  body
+) = {
+  box( // load bearing box :upside_down_face:
+    grid(
+      columns: (1fr, auto),
+      [#body],
+      {
+        v(style.exp_bar.bar_offset)
+        box(
+          width: style.exp_bar.width,
+          height: style.exp_bar.height,
+          fill: style.colors.lighter,
+          radius: style.exp_bar.corner_radius,
+          box(
+            width: filled,
+            height: style.exp_bar.height,
+            fill: style.colors.base,
+            radius: style.exp_bar.corner_radius,
+          )
+        )
+      }
+    )
+  )
 }
 
 #let machine_reading_keyword_dump = [ // this actually does help and i hate that

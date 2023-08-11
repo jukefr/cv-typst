@@ -72,7 +72,7 @@
 
 
   base_layout(
-    style,
+    style: style,
     header,
     lcol, rcol
   )
