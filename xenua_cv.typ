@@ -19,7 +19,7 @@
       ])} else {none}
   )
   set text(
-    font: "Inter",
+    font: "Atkinson Hyperlegible",
     size: style.size.base,
     fill: style.colors.text
   )

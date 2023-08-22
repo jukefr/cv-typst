@@ -2,7 +2,7 @@
 
 #let process_colors(colors: (:)) = {
   if colors.at("base", default: none) == none {
-    colors.insert("base", rgb("#b00b69"))
+    colors.insert("base", rgb("#bd93f9"))
   }
   if colors.at("light", default: none) == none {
     colors.insert("light", colors.base.lighten(35%))
