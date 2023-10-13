@@ -1,28 +1,31 @@
-# typst cv
+# [cv-typst](https://codeberg.org/juke/cv-typst)
+fork of https://git.xenua.me/xenua/cv-typst for my own CVs
 
-it's what it says on the tin
+## usage
 
-## what
-
-it's a cv (template and content) used by ≥1 people
-
-## why
-
-typst is cool and i need a cv
-
-## ok how
-
-copy the template folder and get writing
-
-you probably want to customize the look, see xenua_cv for an example and
-look at the [typst documentation](https://typst.app/docs/reference/) for reference
-
-then build with typst (≥0.6): 
-
-```
+```shell
 # `--root .` is needed because by default typst doesn't allow
 #   any files that are above the main file in the fs tree
-typst c --root . path/to/your/cv.typ
+typst c --root . kay_en/cv.typ
+typst c --root . kay_fr/cv.typ
 ```
 
-and find your cv.pdf next to your cv.typ
+
+## Development
+
+To clone the repository locally:
+
+```bash
+$ git clone https://codeberg.org/juke/cv-typst.git
+```
+
+## Contributing
+
+Feel free to contact via the email bellow with a patch or anything.
+
+### Issues
+Open new issues by mailing [issues+cv-typst@juke.fr](mailto:issues+cv-typst@juke.fr)
+
+---
+beep boop
+

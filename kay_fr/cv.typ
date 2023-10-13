@@ -38,18 +38,6 @@
     Études à l'école \
     Auto-évaluation : _A2_
   ],
-  fullstackery: [
-      == Répartition des Compétences
-
-    #exp_bar(100%)[*Backend*]
-    *\~6 ans* d'expérience professionnelle et projets personnels
-
-    #exp_bar(40%)[*Frontend*]
-    *\~3 ans* d'expérience professionnelle et projets personnels
-
-    #exp_bar(55%)[*Devops*]
-    *\~3 ans* d'expérience professionnelle et projets personnels
-  ],
   work: [
     == Expériences Professionnelles
 
@@ -57,20 +45,6 @@
       line(length: 90%, start: (5%, -2mm), stroke: 0.2mm + xenua_style.colors.text.lighten(70%))
       v(-4mm)
     }
-
-    #work_item(
-      title: "Développeur·euse Fullstack",
-      time: "Jan 2023 - Present",
-      location: "Remote",
-      ref: accent[#lenk("https://www.linkedin.com/company/98501196/")[ Amongus Solutions]]
-    )
-
-    Indépendant·e dans le cadre d'une société unipersonnelle et exerçant un travail en free-lance.
-
-    Technologies utilisées jusqu'à présent incluent: *Playwright, JavaScript, Node.js, Express.js, React.js, Next.js*
-
-
-    #sep
 
     #work_item(
       title: "Développeur·euse Backend",
@@ -82,20 +56,6 @@
     Au sein d'une équipe agile diversifiée (management, ops, frontend, backend, data) en tant que développeur·euse backend Node.js pour l'évolution d'un projet interne "GEDI" orchestrant des briques de machine learning pour l'exploration et la prospection d'ensembles de données existants en interne de nos clients B2B ou B2G. J'ai également travaillé·e sur la création de packages internes (service api d'internationalisation avec intégration i18next, modèles de tests de contrats gitlab ci, utilitaires de code empaquetés en tant que bibliothèques privées, etc) pour accélérer le démarrage de nouveaux projets.
 
     Technologies utilisées incluent: *JavaScript, Node.js, Typescript, Express.js, Jest, PostgreSQL, Elasticsearch, Gitlab CI, Linux, Docker, Contract Testing, AWS*
-
-
-    #sep
-
-    #work_item(
-      title: "Développeur·euse Fullstack",
-      time: "Feb 2019 - May 2020",
-      location: "Remote",
-      ref: accent[#lenk("https://www.linkedin.com/company/42458700/")[ GNR8]]
-    )
-
-    Tout juste sorti·e d'une expérience professionnelle de deux ans à temps plein, j'ai voulu·e tenter de créer ma propre startup. Le produit était un PaaS qui proposait de la génération de comptes pour les agences de marketing internet. Réalisé avec Node.js, Puppeteer et un système CI/CD basé sur Kubernetes. J'ai dû·e mettre fin à cette entreprise en raison de l'évolution constante des législations sur ce type de marchés de niche avant-gardistes ainsi que de problèmes personnels concernant l'utilisation de cette technologie.
-
-    Technologies utilisées incluent: *JavaScript, Node.js, Express.js, React.js, Docker, Linux, AWS, Jest*
 
 
     #sep
@@ -120,8 +80,6 @@
     #section.tech
 
     #section.natlang
-
-    #section.fullstackery
   ],
   [
     #section.work

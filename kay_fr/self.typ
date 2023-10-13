@@ -10,5 +10,5 @@
   (fa-at(), email),
   (fa-id-card(), [ielles/lae/elle]),
   (fa-map-marker-alt(), [Paris, France]),
-  ([*\[#h(-1pt)m#h(-1pt)\]*], link("https://matrix.to/#/@kay:juke.fr")[\@kay:juke.fr])
+  ([*\[#h(-1pt)m#h(-1pt)\]*], link("https://matrix.to/#/@kay:matrix.org")[\@kay:matrix.org])
 )
