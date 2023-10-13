@@ -3,6 +3,8 @@ fork of https://git.xenua.me/xenua/cv-typst for my own CVs
 
 ## usage
 
+install font-awesome and atkinson-hyperlegible
+
 ```shell
 # `--root .` is needed because by default typst doesn't allow
 #   any files that are above the main file in the fs tree
