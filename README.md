@@ -1,6 +1,9 @@
 # [cv-typst](https://codeberg.org/juke/cv-typst)
 fork of https://git.xenua.me/xenua/cv-typst for my own CVs
 
+![Typst](https://img.shields.io/badge/Typst-239DAD?style=flat-square&logo=typst&logoColor=white)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support-FF5E5B?style=flat-square&logo=ko-fi&logoColor=white)](https://ko-fi.com/cmoswipe)
+
 ## usage
 
 install font-awesome and atkinson-hyperlegible
