@@ -1,36 +1,26 @@
-# [cv-typst](https://codeberg.org/juke/cv-typst)
-fork of https://git.xenua.me/xenua/cv-typst for my own CVs
+# cv-typst
+
+Personal English and French resumes written in Typst, forked from `xenua/cv-typst`.
 
 ![Typst](https://img.shields.io/badge/Typst-239DAD?style=flat-square&logo=typst&logoColor=white)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support-FF5E5B?style=flat-square&logo=ko-fi&logoColor=white)](https://ko-fi.com/cmoswipe)
 
-## usage
+## Requirements
 
-install font-awesome and atkinson-hyperlegible
+- [Typst](https://typst.app/)
+- Font Awesome and Atkinson Hyperlegible installed locally
 
-```shell
-# `--root .` is needed because by default typst doesn't allow
-#   any files that are above the main file in the fs tree
-typst c --root . kay_en/cv.typ
-typst c --root . kay_fr/cv.typ
-```
+## Build
 
-
-## Development
-
-To clone the repository locally:
+Pass `--root .` so Typst can import shared template files from the repository root:
 
 ```bash
-$ git clone https://codeberg.org/juke/cv-typst.git
+git clone https://github.com/jukefr/cv-typst.git
+cd cv-typst
+typst compile --root . kay_en/cv.typ
+typst compile --root . kay_fr/cv.typ
 ```
 
-## Contributing
+## Credits
 
-Feel free to contact via the email bellow with a patch or anything.
-
-### Issues
-Open new issues by mailing [issues+cv-typst@juke.fr](mailto:issues+cv-typst@juke.fr)
-
----
-beep boop
-
+Template forked from [xenua/cv-typst](https://git.xenua.me/xenua/cv-typst).
